@@ -1,7 +1,7 @@
 # Disconnected Landlords Project
 
 ## Admin Stream
-The **Admin Stream** includes:
+The **Admin Data** folder includes:
 - **Text files** introducing datasets available from Geovation and publicly available sources.
 - **Notes** and **sample code** for understanding and processing these datasets.
 - **Title and CCOD Datasets**:
